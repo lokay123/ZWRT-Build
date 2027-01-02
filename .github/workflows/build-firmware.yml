@@ -21,19 +21,19 @@ on:
       dev_star_sg350h:
         description: 'SG350H'
         type: boolean
-        default: true
+        default: false
       dev_zte_g7615:
         description: 'G7615'
         type: boolean
-        default: true
+        default: false
       dev_zte_f7005mv3:
         description: 'F7005MV3'
         type: boolean
-        default: true
+        default: false
       dev_zte_g7615av5:
         description: 'G7615AV5'
         type: boolean
-        default: true
+        default: false
       # ---------- 其他光猫 ----------
       dev_zte_f7005tv3:
         description: 'F7005TV3'
@@ -43,6 +43,10 @@ on:
         description: 'HX5-9saLite'
         type: boolean
         default: false
+      dev_skyworth_sk-d847n:
+        description: 'SK-D847N'
+        type: boolean
+        default: true
       dev_skyworth_sk-d840n:
         description: 'SK-D840N'
         type: boolean
@@ -66,11 +70,11 @@ on:
       dev_zte_f7615mv3:
         description: 'F7615MV3'
         type: boolean
-        default: false
+        default: true
       dev_zte_f7615mv30:
         description: 'F7615MV30'
         type: boolean
-        default: false
+        default: true
       dev_zte_f7615tv3-4m:
         description: 'F7615TV3 4M'
         type: boolean
@@ -101,12 +105,12 @@ on:
         description: '编译成功后创建 Release'
         required: false
         type: boolean
-        default: true
+        default: false
       check_only:
         description: '只验证配置，不编译'
         required: false
         type: boolean
-        default: false
+        default: true
       upstream_ref:
         description: '上游 ref（留空用 vars.UPSTREAM_REF 或 master）'
         required: false
